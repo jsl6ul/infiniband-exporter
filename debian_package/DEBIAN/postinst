@@ -1,0 +1,3 @@
+systemctl enable infiniband-exporter.service || exit 0
+systemctl start infiniband-exporter.service || exit 0
+exit 0

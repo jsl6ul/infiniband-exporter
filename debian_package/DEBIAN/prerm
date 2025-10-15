@@ -1,0 +1,3 @@
+systemctl disable infiniband-exporter.service || exit 0
+systemctl stop infiniband-exporter.service || exit 0
+exit 0

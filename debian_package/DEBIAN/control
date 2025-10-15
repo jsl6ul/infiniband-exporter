@@ -1,0 +1,11 @@
+Package: prometheus-infiniband-exporter
+Version: 0.0.7
+Depends: python3, infiniband-diags, python3-prometheus-client
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ChangeMe
+Description: Prometheus exporter for a Infiniband fabric
+ This exporter only need to be installed on one server connected to the fabric,
+ it will collect all the ports statistics on all the switches.
+ https://github.com/guilbaults/infiniband-exporter
